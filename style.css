@@ -19,15 +19,15 @@
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --bg: #13111A;
-        --card: #1F1B2C;
-        --line: #3A3354;
-        --text: #EEEAF8;
-        --muted: #B3AACB;
-        --accent: #A47DEE;
-        --accent-text: #C2A6F7;
-        --accent-soft: #2C2347;
-        --on-accent: #170F2A;
+        --bg: #1B1A1F;
+        --card: #25242B;
+        --line: #3A3942;
+        --text: #DCDAE3;
+        --muted: #A3A0AE;
+        --accent: #A991E8;
+        --accent-text: #C3B2F2;
+        --accent-soft: #2E2A3F;
+        --on-accent: #17141F;
     }
 }
 
