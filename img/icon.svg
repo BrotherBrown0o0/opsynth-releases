@@ -1,0 +1,14 @@
+<!-- Opsynth icon: EzyVim's icon (EzyVim/scripts/make-icon.ps1) as a vector, recoloured: four white chevrons pointing
+     out on a lavender (#A47DEE) rounded square. Same 800-unit square around the centre, same chevron outline, each one a quarter
+     turn from the last, corners softened by a round-joined outline in the same colour. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-400 -400 800 800" width="256" height="256">
+  <defs>
+    <path id="chevron" d="M0 -298 L100 -198 L100 -122 L64 -122 L0 -184 L-64 -122 L-100 -122 L-100 -198 Z"
+          fill="#FFFFFF" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round"/>
+  </defs>
+  <rect x="-400" y="-400" width="799" height="799" rx="160" ry="160" fill="#A47DEE"/>
+  <use href="#chevron"/>
+  <use href="#chevron" transform="rotate(90)"/>
+  <use href="#chevron" transform="rotate(180)"/>
+  <use href="#chevron" transform="rotate(270)"/>
+</svg>

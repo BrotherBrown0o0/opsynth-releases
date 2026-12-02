@@ -1,0 +1,47 @@
+Opsynth™ licence
+
+Copyright (c) 2026 BrotherBrown0o0. All rights reserved.
+
+This licence covers the Opsynth desktop app, its installer and its updates (together, "the software"). The software
+is made by an individual developer in the United Kingdom, known on GitHub as BrotherBrown0o0 ("the developer"). By
+installing or using the software, you agree to this licence.
+
+1. Use
+   You may install and use the software free of charge, for personal use and for work, on any computer you use.
+
+2. Copies
+   You may share the unmodified installer, as the developer published it, free of charge. You may not distribute
+   modified copies of the software or its installer, and you may not sell the software.
+
+3. Reverse engineering
+   You may not reverse engineer, decompile or disassemble the software, except where the law allows you to do so
+   whatever this licence says.
+
+4. Ownership
+   The software is licensed to you, not sold. The developer keeps every right not granted in this licence. "Opsynth"
+   and the Opsynth icon are the developer's trade marks.
+
+5. Other people's software
+   The software includes open-source components and runs other tools (such as Claude Code, which ships with the
+   software). Each of these is covered by its own licence and terms, which apply to it instead of this licence.
+
+6. Later versions
+   The software is free to use for now. The developer may offer later versions, or extra features, under different
+   terms, including paid plans.
+
+7. No warranty
+   The software is provided "as is", without warranty of any kind, express or implied, including any warranty of
+   satisfactory quality, fitness for a particular purpose or non-infringement, to the extent the law allows.
+
+8. Limitation of liability
+   To the extent the law allows, the developer is not liable for any loss or damage arising from your use of the
+   software, or from your inability to use it, including loss of data, profits or business. Nothing in this licence
+   limits liability for death or personal injury caused by negligence, for fraud, or for anything else that cannot
+   be limited by law.
+
+9. Ending this licence
+   This licence ends automatically if you break it. When it ends, you must stop using the software and delete your
+   copies.
+
+10. Law
+    This licence is governed by the law of England and Wales, and the courts of England and Wales have jurisdiction.
